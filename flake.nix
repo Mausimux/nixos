@@ -1,24 +1,9 @@
 {
-	inputs = {
-		nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
-		hjem = {
-			url = "github:feel-co/hjem";
-			inputs.nixpkgs.follows = "nixpkgs";
-		};
-		hyprland = {
-			url = "github:hyprwm/Hyprland";
-			inputs.nixpkgs.follows = "nixpkgs";
-		};
-		millennium = {
-			url = "github:SteamClientHomebrew/Millennium?dir=packages/nix";
-			inputs.nixpkgs.follows = "nixpkgs";
-		};
-		nvf = {
-			url = "github:notashelf/nvf";
-			inputs.nixpkgs.follows = "nixpkgs";
-		};
-	};
-	outputs = inputs @ {nixpkgs, ...}: let
+	outputs = args: let
+		inputs = (import ./.tack) {overrides = args.tackOverrides or {};};
+
+		nixpkgs = inputs.nixpkgs;
+
 		hostname = "nixos";
 
 		lib = nixpkgs.lib;
@@ -29,8 +14,11 @@
 			filtered =
 				lib.filterAttrs (
 					name: type:
-						(lib.hasSuffix ".nix" name && !(builtins.elem name exclude))
-						|| (type == "directory" && builtins.pathExists (path + "/${name}/default.nix"))
+						!(builtins.elem name exclude)
+						&& (
+							(lib.hasSuffix ".nix" name)
+							|| (type == "directory" && builtins.pathExists (path + "/${name}/default.nix"))
+						)
 				)
 				directoryContents;
 

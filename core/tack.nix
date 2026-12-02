@@ -1,0 +1,5 @@
+{...}: {
+	programs.tack = {
+		enable = true;
+	};
+}
