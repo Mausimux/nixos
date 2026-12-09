@@ -2,7 +2,6 @@
   "$declared": {
     "hjem": "github:feel-co/hjem",
     "hyprland": "github:hyprwm/Hyprland",
-    "millennium": "github:SteamClientHomebrew/Millennium",
     "nixpkgs": "github:NixOS/nixpkgs/nixos-unstable",
     "nvf": "github:notashelf/nvf"
   },
@@ -22,15 +21,6 @@
     "rev": "87a4d945eefd0f74bb06a9d3a1fc05aa4cee8ee3",
     "narHash": "sha256-qSY0P87xWvV51jmjzgDLLBZN739cueCaNSluzOc/Kp8=",
     "lastModified": 1796566251,
-    "public": true
-  },
-  "millennium": {
-    "type": "github",
-    "owner": "SteamClientHomebrew",
-    "repo": "Millennium",
-    "rev": "3b3702aa4838a22dbf7277dbd535d40499f26e4a",
-    "narHash": "sha256-BPZeT1hnHARhoEQwkUjW6WCUC4c7A7tE3Zrh9z76EeQ=",
-    "lastModified": 1795299394,
     "public": true
   },
   "nixpkgs": {

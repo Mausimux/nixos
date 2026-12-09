@@ -63,10 +63,6 @@ url = "github:feel-co/hjem"
 [inputs.hyprland]
 url = "github:hyprwm/Hyprland"
 
-[inputs.millennium]
-url = "github:SteamClientHomebrew/Millennium"
-dir = "packages/nix"
-
 [inputs.nixpkgs]
 url = "github:NixOS/nixpkgs/nixos-unstable"
 patches = ["https://github.com/NixOS/nixpkgs/pull/596428"]

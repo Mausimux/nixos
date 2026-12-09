@@ -1,13 +1,7 @@
-{
-	inputs,
-	pkgs,
-	...
-}: {
-	nixpkgs.overlays = [inputs.millennium.overlays.default];
-
+{pkgs, ...}: {
 	programs.steam = {
 		enable = true;
-		package = pkgs.millennium-steam;
+		package = pkgs.steamWithMillennium;
 		extraCompatPackages = with pkgs; [
 			proton-ge-bin
 		];
