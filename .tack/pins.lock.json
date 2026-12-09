@@ -9,18 +9,18 @@
     "type": "github",
     "owner": "feel-co",
     "repo": "hjem",
-    "rev": "ac916fbd74489f393eace13ad36e46c780cee273",
-    "narHash": "sha256-3baDGAqh9WHnXmWUvf/lAuwhY0+yIeNYvGhOcfUg7cw=",
-    "lastModified": 1796127263,
+    "rev": "1b32026163d76a9a4c7825aaf0f1a350babb21d3",
+    "narHash": "sha256-Mg1C5oy6BBuDm9rPtVSLp0MtwaAvqhRV6kK5SMXQ1MU=",
+    "lastModified": 1796609731,
     "public": true
   },
   "hyprland": {
     "type": "github",
     "owner": "hyprwm",
     "repo": "Hyprland",
-    "rev": "87a4d945eefd0f74bb06a9d3a1fc05aa4cee8ee3",
-    "narHash": "sha256-qSY0P87xWvV51jmjzgDLLBZN739cueCaNSluzOc/Kp8=",
-    "lastModified": 1796566251,
+    "rev": "d3e41f9aff00790bed527929b1f6494374e0a67f",
+    "narHash": "sha256-fKEwztzz7yW5pp+ctubdZFzA6ISyKUnlx8skxfis/RQ=",
+    "lastModified": 1796749958,
     "public": true
   },
   "nixpkgs": {
@@ -51,9 +51,9 @@
     "type": "github",
     "owner": "notashelf",
     "repo": "nvf",
-    "rev": "9dc5dde27c3b41162f0762d6ad216e611c323379",
-    "narHash": "sha256-2+JsZxR3GzRDrThGKZOyG+LMeAfH0stib7RLyY8xbZ0=",
-    "lastModified": 1796224063,
+    "rev": "e5cd00133097e93b73860c6551d836619cdae531",
+    "narHash": "sha256-Z9ejE8Szh3brmVigH9zHZ19QBTs8HHWkqN/BePe2PVc=",
+    "lastModified": 1796764695,
     "public": true
   }
 }
