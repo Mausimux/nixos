@@ -65,7 +65,6 @@ url = "github:hyprwm/Hyprland"
 
 [inputs.nixpkgs]
 url = "github:NixOS/nixpkgs/nixos-unstable"
-patches = ["https://github.com/NixOS/nixpkgs/pull/596428"]
 
 [inputs.nvf]
 url = "github:notashelf/nvf"
