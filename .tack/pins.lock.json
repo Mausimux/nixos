@@ -18,9 +18,9 @@
     "type": "github",
     "owner": "hyprwm",
     "repo": "Hyprland",
-    "rev": "8b1afa010f2d5070001958508ad69811267ebac0",
-    "narHash": "sha256-VQsNVfbsH0Wfep2bbgxQpZOkmJwFXRWh1/qbKA1kZLE=",
-    "lastModified": 1797603528,
+    "rev": "9c78b84e74d768ab96da086ee959a875d1803374",
+    "narHash": "sha256-9wD4jl5pSQp1TipIE4JrjNkX0HHNQd7Vv/0bSNy2OK0=",
+    "lastModified": 1797766271,
     "public": true
   },
   "nixpkgs": {
