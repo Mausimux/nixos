@@ -1,0 +1,3 @@
+[submodule "desktop/hypr"]
+	path = desktop/hypr
+	url = git@github.com:Mausimux/hypr
