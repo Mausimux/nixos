@@ -1,3 +1,6 @@
 [submodule "users/mausi/hypr"]
 	path = users/mausi/hypr
 	url = git@github.com:Mausimux/hypr
+[submodule "users/mausi/quickshell"]
+	path = users/mausi/quickshell
+	url = git@github.com:Mausimux/quickshell.git

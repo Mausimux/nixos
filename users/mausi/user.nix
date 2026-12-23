@@ -9,5 +9,6 @@
 
 	hjem.users.mausi.xdg.config.files = {
 		"hypr".source = ./hypr;
+		"quickshell".source = ./quickshell;
 	};
 }
