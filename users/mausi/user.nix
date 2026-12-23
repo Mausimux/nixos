@@ -6,4 +6,8 @@
 			"wheel"
 		];
 	};
+
+	hjem.users.mausi.xdg.config.files = {
+		"hypr".source = ./hypr;
+	};
 }

@@ -25,6 +25,4 @@
 	};
 
 	services.udev.extraRules = ''SUBSYSTEM=="input", ATTRS{idVendor}=="3434", ATTRS{idProduct}=="0353", ENV{ID_INPUT_JOYSTICK}="0"'';
-
-	hjem.users.mausi.xdg.config.files."hypr".source = ./hypr;
 }
